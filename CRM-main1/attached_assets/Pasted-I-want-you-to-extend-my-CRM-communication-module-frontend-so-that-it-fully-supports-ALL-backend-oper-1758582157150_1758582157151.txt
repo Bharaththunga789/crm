@@ -1,0 +1,44 @@
+I want you to extend my CRM communication module frontend so that it fully supports ALL backend operations. Currently, only 9/15 backend operations are available in the UI (dashboard, conversations, send email, quick reply, attachments, search/filters, AI summarize/reply/sentiment).  
+
+🚀 Add the missing **6 backend operations** into the frontend UI:
+
+1. **Email Templates (CRUD)**
+   - Create a new "📑 Templates" tab in the navigation bar.
+   - Show a list of templates with subject + preview.
+   - Add "Create Template" button with modal (subject, body, placeholders).
+   - Edit/Delete options for existing templates.
+
+2. **Email Scheduling**
+   - On the email compose form, add a "📅 Schedule Send" option.
+   - Allow choosing a date/time via datetime picker.
+   - Save scheduled emails to backend and display confirmation.
+
+3. **Message Management**
+   - In the conversation timeline, add "🗑️ Delete" and "📦 Archive" buttons on each message bubble.
+   - Call backend endpoints to archive/delete.
+
+4. **Scheduled Email Management**
+   - Create a "⏳ Scheduled Emails" section under the "Templates" tab.
+   - List all pending scheduled emails with recipient, subject, scheduled time.
+   - Add "Cancel" button to remove them.
+
+5. **Global Message Search**
+   - Add a global search bar at the top of dashboard.
+   - Allow searching across message **content**, not just candidate names/emails.
+   - Display results grouped by candidate.
+
+6. **Reply/Forward specific messages**
+   - On each email bubble, add "↩️ Reply" and "➡️ Forward".
+   - Reply opens the email form with subject prefilled ("Re: ...") and quoted body.
+   - Forward opens with subject prefilled ("Fwd: ...") and quoted body, plus option to enter recipient email.
+
+🎨 UI Requirements:
+- Keep using TailwindCSS for clean, modern design.
+- Use modals for forms (create/edit template, schedule email, reply/forward).
+- Stick to the existing dashboard + conversation layout, just extend functionality.
+
+✅ Acceptance Criteria:
+- All 15 backend operations should now be fully usable via frontend.
+- The UI must be intuitive and consistent with current design.
+- Test by creating a template, scheduling an email, archiving a message, canceling a scheduled email, global search, and replying/forwarding.
+
